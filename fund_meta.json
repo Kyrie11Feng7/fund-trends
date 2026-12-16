@@ -43,8 +43,8 @@
       "trackErr": null
     },
     "510300": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 0.15,
+      "custFee": 0.05,
       "trackErr": 2.655,
       "trackErrNote": "年化跟踪误差（净值 vs sh000300，约 399 个交易日）"
     },
@@ -61,35 +61,35 @@
       "trackErrNote": "年化跟踪误差（净值 vs sh000012，约 399 个交易日）"
     },
     "513100": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 0.6,
+      "custFee": 0.2,
       "trackErr": null,
       "trackErrNote": "纳指100 无独立可比对标指数（沙箱不可达），无法计算"
     },
     "518880": {
       "mgmtFee": 0.5,
       "custFee": 0.1,
-      "trackErr": 5.238,
+      "trackErr": 5.237,
       "trackErrNote": "年化跟踪误差（净值 vs sh518880，约 399 个交易日）"
     },
     "539002": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 1.2,
+      "custFee": 0.2,
       "trackErr": null
     },
     "017436": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 1.2,
+      "custFee": 0.2,
       "trackErr": null
     },
     "000043": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 1.2,
+      "custFee": 0.2,
       "trackErr": null
     },
     "017093": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 0.8,
+      "custFee": 0.2,
       "trackErr": null
     },
     "006555": {
@@ -98,8 +98,8 @@
       "trackErr": null
     },
     "017730": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 1.2,
+      "custFee": 0.2,
       "trackErr": null
     },
     "012920": {
@@ -108,18 +108,18 @@
       "trackErr": null
     },
     "006373": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 1.2,
+      "custFee": 0.2,
       "trackErr": null
     },
     "001668": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 1.2,
+      "custFee": 0.2,
       "trackErr": null
     },
     "005698": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 1.2,
+      "custFee": 0.2,
       "trackErr": null
     },
     "002891": {
@@ -153,8 +153,8 @@
       "trackErr": null
     },
     "008253": {
-      "mgmtFee": null,
-      "custFee": null,
+      "mgmtFee": 1.2,
+      "custFee": 0.2,
       "trackErr": null
     },
     "016664": {
