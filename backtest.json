@@ -2,73 +2,59 @@
   "summary": {
     "signalName": "短期信号前瞻验证",
     "holdDays": 5,
-    "sampleSignals": 5696,
-    "winRate": 0.5426615168539326,
-    "avgReturnPct": 0.52,
-    "benchmarkWinRate": 0.5557990867579908,
+    "sampleSignals": 4804,
+    "winRate": 0.5412156536219817,
+    "avgReturnPct": 0.54,
+    "benchmarkWinRate": 0.5563835616438356,
     "bySignalForward": [
       {
         "signal": "弱势下行",
-        "count": 5209,
-        "avgFwdReturnPct": 0.38,
-        "winRate": 0.5678633134958725
+        "count": 4283,
+        "avgFwdReturnPct": 0.37,
+        "winRate": 0.5706280644408125
       },
       {
         "signal": "偏强",
-        "count": 5293,
-        "avgFwdReturnPct": 0.42,
-        "winRate": 0.5356130738711505
+        "count": 4480,
+        "avgFwdReturnPct": 0.43,
+        "winRate": 0.5341517857142857
       },
       {
         "signal": "超卖待反弹",
-        "count": 403,
-        "avgFwdReturnPct": 1.9,
-        "winRate": 0.6352357320099256
+        "count": 324,
+        "avgFwdReturnPct": 2.06,
+        "winRate": 0.6388888888888888
       },
       {
         "signal": "超卖但趋势强",
-        "count": 45,
-        "avgFwdReturnPct": 3.91,
-        "winRate": 0.8222222222222222
+        "count": 38,
+        "avgFwdReturnPct": 4.4,
+        "winRate": 0.868421052631579
       }
     ],
-    "validFunds": 30
+    "validFunds": 25
   },
   "byGroup": [
     {
-      "group": "G6",
-      "name": "宽基指数",
-      "sampleSignals": 582,
-      "winRate": 0.5240549828178694,
-      "avgReturnPct": 0.18
-    },
-    {
       "group": "G2",
       "name": "信息科技/半导体/AI",
-      "sampleSignals": 2128,
-      "winRate": 0.5587406015037594,
-      "avgReturnPct": 0.7
-    },
-    {
-      "group": "G1",
-      "name": "纳指100/美股成长",
-      "sampleSignals": 812,
-      "winRate": 0.5086206896551724,
-      "avgReturnPct": 0.32
+      "sampleSignals": 1961,
+      "winRate": 0.5563488016318205,
+      "avgReturnPct": 0.68
     },
     {
       "group": "G5",
       "name": "新兴/亚洲/混合",
-      "sampleSignals": 987,
-      "winRate": 0.5663627152988855,
-      "avgReturnPct": 0.6
+      "sampleSignals": 786,
+      "winRate": 0.5674300254452926,
+      "avgReturnPct": 0.68
     },
     {
-      "group": "G3",
-      "name": "全球新能源车",
-      "sampleSignals": 358,
-      "winRate": 0.49441340782122906,
-      "avgReturnPct": 0.06
+      "group": "G6",
+      "name": "宽基指数",
+      "sampleSignals": 384,
+      "winRate": 0.5130208333333334,
+      "avgReturnPct": 0.1
     },
     {
       "group": "G7",
@@ -78,6 +64,13 @@
       "avgReturnPct": 0.03
     },
     {
+      "group": "G1",
+      "name": "纳指100/美股成长",
+      "sampleSignals": 658,
+      "winRate": 0.5075987841945289,
+      "avgReturnPct": 0.3
+    },
+    {
       "group": "G8",
       "name": "黄金",
       "sampleSignals": 192,
@@ -85,14 +78,21 @@
       "avgReturnPct": 0.33
     },
     {
+      "group": "G3",
+      "name": "全球新能源车",
+      "sampleSignals": 187,
+      "winRate": 0.46524064171123,
+      "avgReturnPct": -0.04
+    },
+    {
       "group": "G4",
       "name": "A股科创主题",
-      "sampleSignals": 421,
-      "winRate": 0.5795724465558195,
-      "avgReturnPct": 1.04
+      "sampleSignals": 420,
+      "winRate": 0.5738095238095238,
+      "avgReturnPct": 1.01
     }
   ],
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "strategy": "逐日判定短期信号标签，统计该标签出现后未来 5 个交易日(forward 5d)的累计收益，验证信号的前瞻含义；winRate/avgReturnPct 仅统计可操作的偏多信号（超卖待反弹/偏强），benchmarkWinRate 为全样本前瞻上涨概率",
   "note": "基于各基金真实历史净值的信号前瞻收益回测，含过拟合/幸存偏差与样本区间风险，不代表未来",
   "disclaimer": "回测为技术信号的历史模拟，非未来收益保证，不构成投资建议"
